@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 1rem;
+        
+        /* Warm peach and coral palette */
+        --background: 0.98 0.01 40;
+        --foreground: 0.25 0.02 30;
+        
+        --card: 1 0 0;
+        --card-foreground: 0.25 0.02 30;
+        --card-border: 0.92 0.02 40 / 30%;
+        
+        --popover: 1 0 0;
+        --popover-foreground: 0.25 0.02 30;
+        
+        --primary: 0.65 0.18 25;
+        --primary-foreground: 1 0 0;
+        
+        --secondary: 0.95 0.03 45;
+        --secondary-foreground: 0.25 0.02 30;
+        
+        --muted: 0.95 0.02 40;
+        --muted-foreground: 0.55 0.03 30;
+        
+        --accent: 0.92 0.04 35;
+        --accent-foreground: 0.25 0.02 30;
+        
+        --destructive: 0.55 0.22 25;
+        --destructive-foreground: 1 0 0;
+        
+        --border: 0.90 0.02 40 / 40%;
+        --input: 0.90 0.02 40 / 40%;
+        --ring: 0.65 0.18 25;
+        
+        /* Custom color tokens */
+        --accent-1: 0.70 0.20 20;
+        --accent-2: 0.65 0.18 35;
+        
+        --section-bg: 0.96 0.02 42;
+        --section-title: 0.30 0.03 25;
+        
+        /* Hero colors */
+        --hero-start: 0.75 0.15 25 / 95%;
+        --hero-mid: 0.70 0.18 35 / 90%;
+        --hero-end: 0.65 0.20 45 / 85%;
+        --hero-text: 0.98 0.01 40;
+        --hero-subtitle: 0.95 0.02 45;
+        --hero-tagline: 0.92 0.03 40;
+        
+        /* CTA colors */
+        --cta-primary: 0.65 0.20 25;
+        --cta-primary-hover: 0.60 0.22 25;
+        --cta-secondary: 0.70 0.18 35;
+        --cta-accent: 0.68 0.19 30;
+        
+        /* Profile ring */
+        --profile-ring-1: 0.75 0.20 25;
+        --profile-ring-2: 0.65 0.18 40;
+        
+        /* Skill colors */
+        --skill-prog-1: 0.68 0.19 30;
+        --skill-prog-2: 0.72 0.17 35;
+        --skill-db-1: 0.65 0.20 25;
+        --skill-db-2: 0.70 0.18 30;
+        --skill-design-1: 0.72 0.18 35;
+        --skill-design-2: 0.68 0.20 40;
+        
+        /* Project colors */
+        --project-1-start: 0.75 0.18 25;
+        --project-1-end: 0.70 0.20 35;
+        --project-2-start: 0.68 0.19 30;
+        --project-2-end: 0.72 0.17 40;
+        --project-3-start: 0.70 0.20 28;
+        --project-3-end: 0.66 0.18 38;
+        
+        /* Achievement colors */
+        --achievement-1-start: 0.72 0.19 30;
+        --achievement-1-end: 0.68 0.21 35;
+        --achievement-2-start: 0.70 0.18 32;
+        --achievement-2-end: 0.66 0.20 38;
+        --achievement-3-start: 0.68 0.20 28;
+        --achievement-3-end: 0.72 0.18 36;
+        --achievement-4-start: 0.74 0.19 33;
+        --achievement-4-end: 0.67 0.21 40;
+        
+        /* Internship colors */
+        --internship-1-start: 0.70 0.19 30;
+        --internship-1-end: 0.66 0.21 38;
+        --internship-2-start: 0.72 0.18 32;
+        --internship-2-end: 0.68 0.20 40;
+        --internship-3-start: 0.69 0.20 28;
+        --internship-3-end: 0.73 0.18 36;
+        
+        /* Leadership colors */
+        --leadership-start: 0.71 0.19 30;
+        --leadership-end: 0.67 0.21 38;
+        
+        /* Contact colors */
+        --contact-email-start: 0.70 0.19 30;
+        --contact-email-end: 0.66 0.21 35;
+        --contact-linkedin-start: 0.68 0.20 32;
+        --contact-linkedin-end: 0.72 0.18 38;
+        --contact-github-start: 0.69 0.19 28;
+        --contact-github-end: 0.71 0.21 36;
+        
+        /* Footer colors */
+        --footer-bg: 0.96 0.02 40;
+        --footer-border: 0.88 0.03 35 / 30%;
+        --footer-text: 0.45 0.03 30;
+        --footer-heart: 0.65 0.20 25;
+        
+        /* Scroll progress */
+        --scroll-bg: 0.90 0.02 40 / 20%;
+    }
+
+    .dark {
+        --background: 0.20 0.02 30;
+        --foreground: 0.95 0.01 40;
+        
+        --card: 0.25 0.02 30;
+        --card-foreground: 0.95 0.01 40;
+        --card-border: 0.40 0.03 35 / 30%;
+        
+        --popover: 0.25 0.02 30;
+        --popover-foreground: 0.95 0.01 40;
+        
+        --primary: 0.75 0.18 25;
+        --primary-foreground: 0.20 0.02 30;
+        
+        --secondary: 0.30 0.03 35;
+        --secondary-foreground: 0.95 0.01 40;
+        
+        --muted: 0.30 0.03 35;
+        --muted-foreground: 0.65 0.03 35;
+        
+        --accent: 0.35 0.04 35;
+        --accent-foreground: 0.95 0.01 40;
+        
+        --destructive: 0.60 0.22 25;
+        --destructive-foreground: 0.95 0.01 40;
+        
+        --border: 0.40 0.03 35 / 30%;
+        --input: 0.40 0.03 35 / 30%;
+        --ring: 0.75 0.18 25;
+        
+        /* Custom color tokens - dark mode */
+        --accent-1: 0.75 0.20 25;
+        --accent-2: 0.70 0.18 35;
+        
+        --section-bg: 0.23 0.02 32;
+        --section-title: 0.92 0.02 40;
+        
+        /* Hero colors - dark */
+        --hero-start: 0.30 0.08 25 / 95%;
+        --hero-mid: 0.28 0.10 35 / 90%;
+        --hero-end: 0.25 0.12 45 / 85%;
+        --hero-text: 0.95 0.01 40;
+        --hero-subtitle: 0.90 0.02 42;
+        --hero-tagline: 0.85 0.03 40;
+        
+        /* CTA colors - dark */
+        --cta-primary: 0.70 0.20 25;
+        --cta-primary-hover: 0.75 0.22 25;
+        --cta-secondary: 0.75 0.18 35;
+        --cta-accent: 0.73 0.19 30;
+        
+        /* Profile ring - dark */
+        --profile-ring-1: 0.75 0.20 25;
+        --profile-ring-2: 0.70 0.18 40;
+        
+        /* Footer colors - dark */
+        --footer-bg: 0.23 0.02 32;
+        --footer-border: 0.40 0.03 35 / 30%;
+        --footer-text: 0.75 0.03 35;
+        --footer-heart: 0.70 0.20 25;
+        
+        /* Scroll progress - dark */
+        --scroll-bg: 0.40 0.03 35 / 20%;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+    
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+@layer utilities {
+    .animate-fade-in {
+        animation: fadeIn 1s ease-in;
+    }
+    
+    .animate-pulse-slow {
+        animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    }
+    
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+}

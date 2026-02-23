@@ -1,0 +1,314 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Professional Portfolio Website for Preethi S",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create Hero section with name, title, tagline, and three CTA buttons (View Projects, Download Resume, Contact Me)",
+      "acceptanceCriteria": [
+        "Hero section displays name, title, and tagline prominently",
+        "Three CTA buttons are visible and functional",
+        "View Projects button scrolls smoothly to projects section",
+        "Contact Me button scrolls smoothly to contact section",
+        "Download Resume button triggers resume file download"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Hero.tsx",
+          "operation": "create",
+          "description": "Create Hero component displaying full name 'Preethi S', title 'Graphic Designer | UI/UX Designer | AI Tools Enthusiast', professional tagline 'Dedicated and composed professional with strong leadership and creative problem-solving skills'. Include three CTA buttons: 'View Projects' with smooth scroll to projects section, 'Download Resume' triggering resume file download, and 'Contact Me' with smooth scroll to contact section. Use the generated hero background image from frontend/public/assets/generated/hero-bg.dim_1920x1080.png as background. Use the generated profile photo from frontend/public/assets/generated/profile-photo.dim_400x400.png for professional headshot display."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render Hero component at the top of the main application layout"
+        },
+        {
+          "path": "frontend/public/resume.pdf",
+          "operation": "create",
+          "description": "Add placeholder resume PDF file for download functionality (to be replaced with actual resume)"
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Create About Me section highlighting education, leadership experience, and passion for creativity with technology",
+      "acceptanceCriteria": [
+        "About Me section displays all educational details accurately",
+        "Leadership accomplishments are highlighted with specific metrics",
+        "Content is written in professional and confident tone",
+        "Section is visually distinct and readable"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/About.tsx",
+          "operation": "create",
+          "description": "Create About component highlighting BCA student status at KSR College of Arts and Science for Women (2023-2026, Pursuing), strong leadership and team management abilities, experience organizing workshops with 80+ participants, conducted leadership seminar with 50+ attendees and 90% positive rating, and passion for combining creativity with technology. Use professional and confident tone with clear visual hierarchy."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render About component below Hero section with proper section ID for scroll navigation"
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Create Skills section with visual indicators organized into Programming, Database, and Design & Tools categories",
+      "acceptanceCriteria": [
+        "Skills are grouped into three distinct categories",
+        "Each skill displays with an icon or animated progress bar",
+        "All 8 skills are listed correctly",
+        "Visual indicators enhance readability and engagement"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Skills.tsx",
+          "operation": "create",
+          "description": "Create Skills component with three categories: Programming (HTML, R Programming), Database (MySQL, MongoDB), and Design & Tools (Graphic Designing, UI/UX Designing, AI/Automation Tools, Software Testing). Use the generated skill icons from frontend/public/assets/generated/skills-icons.dim_800x400.png. Display each skill with animated progress bars or icons for visual engagement."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render Skills component below About section with proper section ID"
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Create Projects section displaying three project cards with hover effects and View Details buttons",
+      "acceptanceCriteria": [
+        "Three project cards are displayed with hover effects",
+        "Each card shows project title and description",
+        "View Details button is present on each card",
+        "Cards have smooth hover animations",
+        "All project details are accurately displayed"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Projects.tsx",
+          "operation": "create",
+          "description": "Create Projects component displaying three project cards with hover effects: (1) Web Application for Digitizing Construction Worker Data with secure storage, fast search access, and replacing paper documentation; (2) Food Delivery Website built using Antigravity AI Tool with professional UI; (3) Google Forms Automation using App Script Tool. Each card includes a 'View Details' button. Implement smooth hover animations on cards. Include filter functionality state management for REQ-12 integration."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render Projects component below Skills section with proper section ID 'projects' for scroll navigation from Hero CTA"
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Create Achievements section listing competitive accomplishments, certifications, workshops, and leadership activities",
+      "acceptanceCriteria": [
+        "All five achievement categories are displayed",
+        "Achievements are presented in an organized, scannable format",
+        "Section highlights competitive and educational accomplishments",
+        "Visual hierarchy emphasizes key achievements"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Achievements.tsx",
+          "operation": "create",
+          "description": "Create Achievements component listing: 2nd Place in Graphic Designing Expert Competition (MSME), NPTEL Certification in Body Language: Key to Professional Success, Speech competition awards, organized 2 workshops titled 'Zero Code to Live App', and conducted leadership seminar. Use organized, scannable format with visual hierarchy emphasizing key accomplishments."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render Achievements component below Projects section with proper section ID"
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Create Internships & Certifications section displaying professional experience and virtual training programs",
+      "acceptanceCriteria": [
+        "All three internships/certifications are listed",
+        "Each entry shows organization, role, and duration where applicable",
+        "Content is formatted consistently and professionally"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Internships.tsx",
+          "operation": "create",
+          "description": "Create Internships component displaying: Graphic Design Intern at CARE Analytics, Chennai (May-June 2025), 10-week Virtual Internship in Cybersecurity, and Software Engineering Job Simulation at Accenture. Format consistently with organization, role, and duration details."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render Internships component below Achievements section with proper section ID"
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Create Leadership & Membership section highlighting MUN participation and delegate experience",
+      "acceptanceCriteria": [
+        "MUN membership and role are clearly stated",
+        "Delegate experience is highlighted with specific details",
+        "Section demonstrates leadership and global awareness"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Leadership.tsx",
+          "operation": "create",
+          "description": "Create Leadership component highlighting Member of Model United Nations (MUN) Club, Delegate of Canada at Intra-college MUN, and participation in debating global trade issues. Emphasize leadership and global awareness with clear visual presentation."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render Leadership component below Internships section with proper section ID"
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Create Contact section with email, social links, and contact form with backend submission",
+      "acceptanceCriteria": [
+        "Email address is displayed and clickable",
+        "LinkedIn and GitHub links are present and functional",
+        "Contact form includes Name, Email, and Message fields",
+        "Form has a submit button",
+        "Form submissions are handled by backend"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Contact.tsx",
+          "operation": "create",
+          "description": "Create Contact component with email preethis15112004@gmail.com (clickable mailto link), LinkedIn profile link, GitHub profile link, and contact form with Name, Email, and Message fields. Implement form submission using backend submitContactForm method from backend interface. Show confirmation message upon successful submission. Include proper section ID 'contact' for scroll navigation from Hero CTA."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render Contact component below Leadership section with proper section ID 'contact'"
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Implement modern UI design with soft gradients, professional typography, smooth scrolling animations, and responsive layout",
+      "acceptanceCriteria": [
+        "Gradient backgrounds are applied throughout",
+        "Poppins or Inter font is used consistently",
+        "Smooth scrolling works when navigating between sections",
+        "Sections fade in as user scrolls",
+        "Layout is fully responsive on mobile and desktop",
+        "Design avoids blue-purple color scheme"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add Poppins or Inter font imports from Google Fonts. Configure soft gradient backgrounds using peach, warm tones (avoiding blue-purple). Apply smooth scroll behavior globally. Set up base typography styles for consistent professional appearance across all text elements."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Configure Tailwind with Poppins or Inter as primary font family. Add custom gradient color stops using soft peach and warm tones. Define responsive breakpoints for mobile and desktop optimization. Add animation utilities for fade-in effects."
+        },
+        {
+          "path": "frontend/src/hooks/useScrollAnimation.ts",
+          "operation": "create",
+          "description": "Create custom hook for section fade-in animations on scroll. Implement Intersection Observer to detect when sections enter viewport and apply fade-in animation classes. Return refs and animation state for components to consume."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Apply smooth scroll behavior to section navigation. Integrate scroll animation hook to enable fade-in effects on all major sections (Hero, About, Skills, Projects, Achievements, Internships, Leadership, Contact). Ensure responsive layout with proper spacing and mobile-first approach."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Implement dark mode toggle switching between light and dark themes across all sections",
+      "acceptanceCriteria": [
+        "Toggle button is visible and accessible",
+        "Dark mode applies to all sections",
+        "Theme preference is consistent throughout browsing session",
+        "Both themes maintain readability and contrast"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/hooks/useDarkMode.ts",
+          "operation": "create",
+          "description": "Create custom hook managing dark mode state using localStorage for persistence. Return current theme state and toggle function. Apply/remove 'dark' class on document root element when theme changes."
+        },
+        {
+          "path": "frontend/src/components/DarkModeToggle.tsx",
+          "operation": "create",
+          "description": "Create DarkModeToggle component with accessible toggle button. Use useDarkMode hook to manage theme state. Display sun/moon icon based on current theme. Position button in top-right corner with fixed positioning for consistent accessibility."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Enable Tailwind dark mode with 'class' strategy. Define dark mode color variants for all sections ensuring readability and proper contrast in both light and dark themes."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render DarkModeToggle component at top level. Ensure all section components respond to dark mode class changes with appropriate styling."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Add scroll progress indicator showing user's position on the page",
+      "acceptanceCriteria": [
+        "Progress indicator is visible while scrolling",
+        "Indicator accurately reflects scroll position",
+        "Visual element does not obstruct content"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ScrollProgress.tsx",
+          "operation": "create",
+          "description": "Create ScrollProgress component displaying horizontal progress bar at top of viewport. Calculate scroll percentage based on document height and window scroll position. Update progress bar width dynamically as user scrolls. Use fixed positioning to keep indicator visible without obstructing content."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render ScrollProgress component at top level so it appears above all content with proper z-index"
+        }
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "summary": "Implement project filter functionality allowing users to filter by category or technology",
+      "acceptanceCriteria": [
+        "Filter controls are visible in projects section",
+        "Filtering updates project display dynamically",
+        "All filter options work correctly",
+        "Users can reset filters to show all projects"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Projects.tsx",
+          "operation": "modify",
+          "description": "Add filter controls above project cards allowing users to filter by category (Web Application, Website, Automation) or technology (AI Tools, App Script, etc.). Implement filter state management to dynamically show/hide project cards based on selected filters. Include 'All' option to reset and show all projects. Update project data structure to include filterable categories and technologies."
+        }
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "summary": "Add footer section with copyright information displaying current year and name",
+      "acceptanceCriteria": [
+        "Footer is present at bottom of page",
+        "Copyright text includes current year dynamically",
+        "Footer styling matches overall design aesthetic"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "create",
+          "description": "Create Footer component with copyright information displaying current year dynamically using JavaScript Date object and Preethi S name. Style footer to match overall design aesthetic with appropriate padding, background, and text color supporting both light and dark modes."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render Footer component at bottom of application layout below Contact section"
+        }
+      ]
+    }
+  ]
+}

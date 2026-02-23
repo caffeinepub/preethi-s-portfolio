@@ -1,0 +1,324 @@
+{
+  "kind": "build_request",
+  "title": "Build professional portfolio website for Preethi S",
+  "projectName": "Preethi Portfolio",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a Hero section displaying full name 'Preethi S', title 'Graphic Designer | UI/UX Designer | AI Tools Enthusiast', professional tagline 'Dedicated and composed professional with strong leadership and creative problem-solving skills', and three CTA buttons: 'View Projects' (scrolls to projects section), 'Download Resume' (downloads resume file), and 'Contact Me' (scrolls to contact section)",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Full name: Preethi S",
+          "Title: Graphic Designer | UI/UX Designer | AI Tools Enthusiast",
+          "Add Call-To-Action buttons: View Projects, Download Resume, Contact Me"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section displays name, title, and tagline prominently",
+        "Three CTA buttons are visible and functional",
+        "View Projects button scrolls smoothly to projects section",
+        "Contact Me button scrolls smoothly to contact section",
+        "Download Resume button triggers resume file download"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create an About Me section highlighting BCA student status at KSR College of Arts and Science for Women (2023-2026, Pursuing), strong leadership and team management abilities, experience organizing workshops with 80+ participants, conducted leadership seminar with 50+ attendees and 90% positive rating, and passion for combining creativity with technology. Use professional and confident tone.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "BCA student at KSR College of Arts and Science for Women (2023–2026, Pursuing)",
+          "Experience organizing workshops (80+ participants)",
+          "Conducted leadership seminar (50+ attendees, 90% positive rating)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "About Me section displays all educational details accurately",
+        "Leadership accomplishments are highlighted with specific metrics",
+        "Content is written in professional and confident tone",
+        "Section is visually distinct and readable"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create a Skills section with visual indicators (icons or animated progress bars) organized into three categories: Programming (HTML, R Programming), Database (MySQL, MongoDB), and Design & Tools (Graphic Designing, UI/UX Designing, AI/Automation Tools, Software Testing)",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Skills Section (with icons or progress bars)",
+          "Programming: HTML, R Programming",
+          "Database: MySQL, MongoDB",
+          "Design & Tools: Graphic Designing, UI/UX Designing, AI/Automation Tools, Software Testing"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Skills are grouped into three distinct categories",
+        "Each skill displays with an icon or animated progress bar",
+        "All 8 skills are listed correctly",
+        "Visual indicators enhance readability and engagement"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create a Projects section displaying three project cards with hover effects: (1) Web Application for Digitizing Construction Worker Data with secure storage, fast search access, and replacing paper documentation; (2) Food Delivery Website built using Antigravity AI Tool with professional UI; (3) Google Forms Automation using App Script Tool. Each card includes a 'View Details' button.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Projects Section (Show as Cards with Hover Effects)",
+          "Project 1: Web Application for Digitizing Construction Worker Data",
+          "Project 2: Food Delivery Website",
+          "Project 3: Google Forms Automation using App Script Tool",
+          "Add 'View Details' buttons for each project"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Three project cards are displayed with hover effects",
+        "Each card shows project title and description",
+        "View Details button is present on each card",
+        "Cards have smooth hover animations",
+        "All project details are accurately displayed"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Create an Achievements section listing: 2nd Place in Graphic Designing Expert Competition (MSME), NPTEL Certification in Body Language: Key to Professional Success, Speech competition awards, organized 2 workshops titled 'Zero Code to Live App', and conducted leadership seminar",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "2nd Place – Graphic Designing Expert Competition (MSME)",
+          "NPTEL Certification – Body Language: Key to Professional Success",
+          "Organized 2 workshops: 'Zero Code to Live App'",
+          "Conducted leadership seminar"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All five achievement categories are displayed",
+        "Achievements are presented in an organized, scannable format",
+        "Section highlights competitive and educational accomplishments",
+        "Visual hierarchy emphasizes key achievements"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Create an Internships & Certifications section displaying: Graphic Design Intern at CARE Analytics, Chennai (May-June 2025), 10-week Virtual Internship in Cybersecurity, and Software Engineering Job Simulation at Accenture",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Graphic Design Intern – CARE Analytics, Chennai (May–June 2025)",
+          "10-week Virtual Internship in Cybersecurity",
+          "Software Engineering Job Simulation – Accenture"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All three internships/certifications are listed",
+        "Each entry shows organization, role, and duration where applicable",
+        "Content is formatted consistently and professionally"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Create a Leadership & Membership section highlighting Member of Model United Nations (MUN) Club, Delegate of Canada at Intra-college MUN, and participation in debating global trade issues",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Member, Model United Nations (MUN) Club",
+          "Delegate of Canada – Intra-college MUN",
+          "Debated global trade issues"
+        ]
+      },
+      "acceptanceCriteria": [
+        "MUN membership and role are clearly stated",
+        "Delegate experience is highlighted with specific details",
+        "Section demonstrates leadership and global awareness"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Create a Contact section with email preethis15112004@gmail.com, LinkedIn profile link, GitHub profile link, and a contact form with fields for Name, Email, and Message with a submit button",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Email: preethis15112004@gmail.com",
+          "LinkedIn profile",
+          "GitHub profile",
+          "Contact form with Name, Email, Message fields"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Email address is displayed and clickable",
+        "LinkedIn and GitHub links are present and functional",
+        "Contact form includes Name, Email, and Message fields",
+        "Form has a submit button",
+        "Form submissions are handled by backend"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Implement modern UI design with soft gradient backgrounds (avoid blue-purple unless specified), professional typography using elegant fonts like Poppins or Inter, smooth scrolling animations, section fade-in animations on scroll, and fully responsive layout optimized for both mobile and desktop devices",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Use modern UI style (glassmorphism or soft gradient background)",
+          "Smooth scrolling animations",
+          "Section fade-in animations",
+          "Elegant fonts (like Poppins or Inter)",
+          "responsive layout (mobile + desktop friendly)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Gradient backgrounds are applied throughout",
+        "Poppins or Inter font is used consistently",
+        "Smooth scrolling works when navigating between sections",
+        "Sections fade in as user scrolls",
+        "Layout is fully responsive on mobile and desktop",
+        "Design avoids blue-purple color scheme"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Implement dark mode toggle that switches between light and dark themes across all sections while maintaining readability and visual appeal",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Dark mode toggle"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Toggle button is visible and accessible",
+        "Dark mode applies to all sections",
+        "Theme preference is consistent throughout browsing session",
+        "Both themes maintain readability and contrast"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Add a scroll progress indicator that shows user's position on the page as they scroll through the portfolio",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Scroll progress indicator"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Progress indicator is visible while scrolling",
+        "Indicator accurately reflects scroll position",
+        "Visual element does not obstruct content"
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "text": "Implement project filter functionality allowing users to filter projects by category or technology",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Project filter option"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Filter controls are visible in projects section",
+        "Filtering updates project display dynamically",
+        "All filter options work correctly",
+        "Users can reset filters to show all projects"
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "text": "Add a footer section with copyright information displaying current year and Preethi S name",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Add footer with copyright"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Footer is present at bottom of page",
+        "Copyright text includes current year dynamically",
+        "Footer styling matches overall design aesthetic"
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "text": "Store contact form submissions in backend with fields for name, email, and message, and provide confirmation upon successful submission",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Contact form with Name, Email, Message fields"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend stores contact form submissions",
+        "Form validation ensures required fields are filled",
+        "User receives confirmation after successful submission",
+        "Submissions are retrievable by portfolio owner"
+      ]
+    }
+  ],
+  "constraints": [
+    "Use React with TypeScript for frontend implementation",
+    "Use Tailwind CSS for styling",
+    "Use Motoko for backend logic",
+    "Maintain single-actor architecture for backend",
+    "Do not modify immutable frontend paths: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, frontend/src/components/ui"
+  ],
+  "nonGoals": [
+    "Blog or content management system",
+    "User authentication or login system",
+    "E-commerce functionality",
+    "Social media feed integration",
+    "Real-time chat features",
+    "Video hosting or streaming",
+    "Analytics dashboard"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Professional hero background with soft peach gradient and abstract geometric elements (hero-bg.dim_1920x1080.png)",
+      "Modern skill icons set including HTML, R, MySQL, MongoDB, design tools, and AI tools in consistent style (skills-icons.dim_800x400.png)",
+      "Professional headshot placeholder or abstract professional portrait illustration (profile-photo.dim_400x400.png)"
+    ],
+    "edits": []
+  }
+}
